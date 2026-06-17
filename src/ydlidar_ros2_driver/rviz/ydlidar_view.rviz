@@ -1,0 +1,23 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Displays:
+- Name: Grid
+  Class: rviz_default_plugins/Grid
+  Enabled: true
+- Name: LaserScan
+  Class: rviz_default_plugins/LaserScan
+  Enabled: true
+  Topic: /scan
+  Reliability Policy: Best Effort
+  Durability Policy: Volatile
+  Style: Points
+  Size (m): 0.05
+Global Options:
+  Fixed Frame: laser_frame
+View Manager:
+  Class: rviz_default_plugins/Orbit
+  Distance: 10
+  Pitch: 1.57
+  Yaw: 1.57
+

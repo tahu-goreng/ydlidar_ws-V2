@@ -2,6 +2,8 @@ build/
 install/
 log/
 
+#Large files
+src/.vscode/browse.vc.db
 
 # Compiled Object files
 *.slo
